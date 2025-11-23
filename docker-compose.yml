@@ -1,0 +1,21 @@
+services:
+  mongo:
+    image: mongo:6.0
+    container_name: nodevault-mongo
+    restart: unless-stopped
+    volumes:
+      - mongo-data:/data/db
+
+  app:
+    build: .                                            # ← THIS BUILDS YOUR CODE
+    container_name: nodevault-app
+    restart: unless-stopped
+    depends_on:
+      - mongo
+    environment:
+      MONGODB_URI: mongodb://mongo:27017/nodevault      # ← correct hostname
+    stdin_open: true
+    tty: true
+
+volumes:
+  mongo-data:
