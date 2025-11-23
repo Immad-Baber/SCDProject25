@@ -105,6 +105,7 @@ SCDProject25/
 1. Clone the repository:
 
  git clone https://github.com/Immad-baber/SCDProject25.git
+ 
  cd SCDProject25
 
 2. Install dependencies:
@@ -119,7 +120,7 @@ SCDProject25/
 
 
 
-* Key Takeaways
+### **Key Takeways**
 - Docker solves environment inconsistencies.
 - Docker Compose simplifies multi-container deployments.
 - MongoDB integration adds persistent storage.
